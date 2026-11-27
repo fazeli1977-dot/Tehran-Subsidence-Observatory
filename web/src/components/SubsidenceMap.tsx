@@ -1,3 +1,4 @@
+import { getOverlayUrl } from "../apiClient";
 import React, { useEffect, useRef } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -188,7 +189,7 @@ export const SubsidenceMap: React.FC<Props> = ({
         [e, s],
         [w, s],
       ];
-      const imgUrl = `/api/raster/${layerKey}/overlay.png`;
+      const imgUrl = getOverlayUrl(layerKey);
 
       if (map.getLayer("tso-raster-layer")) map.removeLayer("tso-raster-layer");
       if (map.getSource("tso-raster")) map.removeSource("tso-raster");

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:pages": "tsc && vite build --mode pages"
   },
   "dependencies": {
     "lucide-react": "^0.460.0",

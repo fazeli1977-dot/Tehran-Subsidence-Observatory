@@ -1,3 +1,7 @@
+import {
+  fetchClimate, fetchCounties, fetchLayers, fetchOsmExposure, fetchOverview,
+  getCountyCsvUrl, getPointCsvHref, getRasterExportUrl, queryPoint as queryPointApi,
+} from "./apiClient";
 import React, { useEffect, useMemo, useState } from "react";
 import {
   Activity,
@@ -68,10 +72,10 @@ export function App() {
 
   useEffect(() => {
     Promise.all([
-      fetch("/api/overview").then((r) => r.json()),
-      fetch("/api/raster/layers").then((r) => r.json()),
-      fetch("/api/boundaries/counties").then((r) => r.json()),
-      fetch("/api/climate/tehran").then((r) => r.json()),
+      fetchOverview(),
+      fetchLayers(),
+      fetchCounties(),
+      fetchClimate(),
     ])
       .then(([ov, lay, cnt, clim]) => {
         setOverview(ov);
@@ -83,8 +87,7 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    fetch(`/api/exposure/osm?category=${encodeURIComponent(osmCategory)}`)
-      .then((r) => r.json())
+    fetchOsmExposure(osmCategory)
       .then(setOsmData)
       .catch((err) => console.error("OSM load failed", err));
   }, [osmCategory]);
@@ -93,8 +96,7 @@ export function App() {
     setSelectedCoord({ lat, lon });
     if (zoom) setFlyToCoord({ lat, lon, zoom });
     setPointLoading(true);
-    fetch(`/api/query/point?lat=${lat.toFixed(6)}&lon=${lon.toFixed(6)}`)
-      .then((r) => r.json())
+    queryPointApi(lat, lon)
       .then((res) => setPointInfo(res))
       .finally(() => setPointLoading(false));
   };
@@ -235,7 +237,7 @@ export function App() {
                 <span>{labels.osmOverlay}</span>
               </label>
 
-              <a className="btn-outline" href={`/api/export/raster/${layerKey}.tif`} download>
+              <a className="btn-outline" href={getRasterExportUrl(layerKey)} download={`tso_tehran_2026_${layerKey}.tif`}>
                 <Download size={14} />
                 <span>{labels.downloadGeoTiff}</span>
               </a>
@@ -316,7 +318,7 @@ export function App() {
                   {(pointInfo.descending_series.length > 0 || pointInfo.ascending_series.length > 0) && (
                     <a
                       className="btn-outline"
-                      href={`/api/export/point-timeseries.csv?lat=${pointInfo.lat}&lon=${pointInfo.lon}`}
+                      href={getPointCsvHref(pointInfo)}
                       download
                     >
                       <Download size={14} />
@@ -368,7 +370,7 @@ export function App() {
         <section className="card table-card">
           <div className="panel-head">
             <h2>{labels.tabCounties}</h2>
-            <a className="btn-outline" href="/api/export/county-stats.csv" download>
+            <a className="btn-outline" href={getCountyCsvUrl()} download="tso_tehran_county_stats_2026.csv">
               <Download size={14} />
               <span>{labels.downloadCountiesCsv}</span>
             </a>
