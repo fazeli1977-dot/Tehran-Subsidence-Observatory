@@ -1,0 +1,40 @@
+﻿{
+  "title": "Tehran Subsidence Observatory: Multi-Track Sentinel-1A/1D IW TOPS SBAS Land Subsidence & 2D Decomposition Platform (2026)",
+  "upload_type": "software",
+  "description": "<p><strong>Tehran Subsidence Observatory</strong> is an open-source, reproducible InSAR processing and bilingual WebGIS platform monitoring active land subsidence across all 16 counties of Tehran Province (13,613.39 km2) using real Sentinel-1A/1D IW TOPS SLC acquisitions (2026-04-03 to 2026-11-05) and AUX_POEORB precise orbits.</p><ul><li><strong>2D Asc+Desc Decomposition:</strong> Peak measured vertical subsidence of -364.0 mm/yr in the Southwest Tehran Plain with 1-sigma uncertainty propagation and zero extrapolation outside burst footprints.</li><li><strong>Curvature-Aware IRLS Detrending:</strong> Separates localized alluvial subsidence bowls from regional ramps against Copernicus GLO-30 DEM.</li><li><strong>Live Public Demo:</strong> <a href=\"https://cd1fb290.tehran-subsidence-observatory.pages.dev/\">https://cd1fb290.tehran-subsidence-observatory.pages.dev/</a></li><li><strong>Source Repository:</strong> <a href=\"https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory\">https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory</a></li></ul>",
+  "creators": [
+    {
+      "name": "Fazeli Sani, Alireza",
+      "affiliation": "Independent Geospatial & Environmental Software Engineer, Tehran, Iran"
+    }
+  ],
+  "keywords": [
+    "InSAR",
+    "Sentinel-1",
+    "SBAS",
+    "Land Subsidence",
+    "Tehran",
+    "Remote Sensing",
+    "Earth Observation",
+    "WebGIS",
+    "FastAPI",
+    "MapLibre GL",
+    "Open Science",
+    "Python"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://cd1fb290.tehran-subsidence-observatory.pages.dev/",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}
