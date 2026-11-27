@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Tehran Subsidence Observatory: Multi-Track Sentinel-1A/1D IW TOPS SBAS Land Subsidence & 2D Decomposition Platform"
+version: 1.0.1
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory"
+url: "https://cd1fb290.tehran-subsidence-observatory.pages.dev/"
+authors:
+  - family-names: "Fazeli Sani"
+    given-names: "Alireza"
+keywords:
+  - InSAR
+  - Sentinel-1
+  - SBAS
+  - Land Subsidence
+  - Tehran
+  - Remote Sensing
+  - WebGIS
