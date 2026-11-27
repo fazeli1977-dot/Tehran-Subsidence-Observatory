@@ -1,0 +1,292 @@
+{
+  "run_id": "prov_province_2026_20261127T125741Z",
+  "phase": "phase3_province",
+  "pipeline_version": "0.1.0-pilot-province",
+  "software_versions": {
+    "engine": "native_tops_province_sbas"
+  },
+  "parameters": {
+    "run_key": "province_2026",
+    "grid_shape": [
+      1296,
+      2826
+    ],
+    "pixel_deg": 0.001,
+    "looks": [
+      5,
+      20
+    ],
+    "wavelength_m": 0.055465763,
+    "start_iso": "2026-04-01T00:00:00Z",
+    "end_iso": "2026-11-26T00:00:00Z",
+    "mosaic_summary": {
+      "DESCENDING": {
+        "tie_equations": 10,
+        "offsets_mm_yr": [
+          -5.1829,
+          2.8434,
+          11.7107,
+          -6.5923,
+          1.9277,
+          -11.2666,
+          -35.3177,
+          -40.8409,
+          -9.2433
+        ],
+        "valid_province_pct": 25.46
+      },
+      "ASCENDING": {
+        "tie_equations": 1,
+        "offsets_mm_yr": [
+          19.2566,
+          -5.8727
+        ],
+        "valid_province_pct": 16.16
+      }
+    },
+    "elapsed_sec": 10.1
+  },
+  "inputs": [
+    {
+      "source_name": "OCHA HDX COD-AB Iran",
+      "url": "https://data.humdata.org/dataset/247b4026-79ff-4b16-95b9-0f366792d2cc/resource/6f85c07b-d29d-4b96-964c-0052b949f3b3/download/irn_admin_boundaries.geojson.zip",
+      "identifier": "cod-ab-irn:IR028",
+      "version": "v01",
+      "acquisition_date": "2019-05-14",
+      "fetched_at": "2026-11-25T15:50:35.533399Z",
+      "license": "CC BY-IGO (http://creativecommons.org/licenses/by/3.0/igo/legalcode)",
+      "unit": "degrees (EPSG:4326)",
+      "crs": "EPSG:4326",
+      "sha256": "607382b2bf5f4da942b28555219ae7ea3492d15104bdcaa4e6836eda25ec64bd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\boundaries\\boundaries\\tehran_province_ir028.geojson",
+      "cache_hit": true,
+      "notes": "Extracted 1 province and 16 counties for IR028"
+    }
+  ],
+  "outputs": [
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_desc_velocity_mm_yr",
+      "product_type": "desc_los_velocity",
+      "path": "data\\processed\\province\\province_2026\\desc_los_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (LOS; negative=away/subsidence)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.2546474843322675,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:45.830261Z",
+      "sha256": "b70192e9821ee5d885267132bd64efb99df4781c4a5a7a613fa004a2ba0380e4",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_desc_velocity_std_mm_yr",
+      "product_type": "desc_los_std",
+      "path": "data\\processed\\province\\province_2026\\desc_los_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.2546474843322675,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:46.349012Z",
+      "sha256": "f14a0c389a7b1148e3c4551c3fa98ef42de3df1f164b2e1329e32eaaca8202fb",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_desc_temporal_coherence",
+      "product_type": "desc_temporal_coherence",
+      "path": "data\\processed\\province\\province_2026\\desc_temporal_coherence.cog.tif",
+      "unit": "dimensionless (0-1)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.2546474843322675,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:46.993219Z",
+      "sha256": "8e8378f07b763b338c7ebe76bf88c047c7df1be0ba9d5a383b4b7dc4b259cc15",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_asc_velocity_mm_yr",
+      "product_type": "asc_los_velocity",
+      "path": "data\\processed\\province\\province_2026\\asc_los_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (LOS; negative=away/subsidence)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.16157217502340646,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:48.102750Z",
+      "sha256": "9d8b1e3d132051d1a2aa6a08b3a92e4a88e3b8cc5f8a4a2c454a2852bb2434b2",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_asc_velocity_std_mm_yr",
+      "product_type": "asc_los_std",
+      "path": "data\\processed\\province\\province_2026\\asc_los_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.16157217502340646,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:48.636251Z",
+      "sha256": "e6f779be4fa245e5c541a601a87d3b5f1976c8bcd56fe44fa85758ac68165018",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_asc_temporal_coherence",
+      "product_type": "asc_temporal_coherence",
+      "path": "data\\processed\\province\\province_2026\\asc_temporal_coherence.cog.tif",
+      "unit": "dimensionless (0-1)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.16157217502340646,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:49.179306Z",
+      "sha256": "7f0102e20484d52f2d7536f5a172e5fb8d354b842e2883695c331bf05c614dd8",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_vertical_velocity_mm_yr",
+      "product_type": "vertical_velocity",
+      "path": "data\\processed\\province\\province_2026\\vertical_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (Up positive, subsidence negative)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.11489227117647102,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:50.006611Z",
+      "sha256": "49b7b6d8307035de7bfc038c7ea970a5bfa88ecb9f39af39d895ec4d1a3bf7cf",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_vertical_std_mm_yr",
+      "product_type": "vertical_std",
+      "path": "data\\processed\\province\\province_2026\\vertical_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.11489227117647102,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:50.527935Z",
+      "sha256": "8a616e701e320f7e12691e8091ed66c1f7ace50d92a6e321fb27648df136ebbb",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_east_west_velocity_mm_yr",
+      "product_type": "east_west_velocity",
+      "path": "data\\processed\\province\\province_2026\\east_west_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (East positive, West negative)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.11489227117647102,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:51.016084Z",
+      "sha256": "bc9f754048285ceec34a9a55778a7c543f600b9f3ba4f7f6a1609b966a193825",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T125741Z_east_west_std_mm_yr",
+      "product_type": "east_west_std",
+      "path": "data\\processed\\province\\province_2026\\east_west_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.11489227117647102,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T12:57:51.479171Z",
+      "sha256": "0b6e1c5afda1cb44e412fd9420ac4217c91118b243c628899eaffcfd85023956",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    }
+  ],
+  "status": "completed",
+  "errors": [],
+  "started_at": "2026-11-27T12:57:44.393744Z",
+  "completed_at": "2026-11-27T12:57:51.673447Z"
+}

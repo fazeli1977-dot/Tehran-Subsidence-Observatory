@@ -1,0 +1,722 @@
+[
+  {
+    "adm2_pcode": "IR028001",
+    "name_en": "Baharestan",
+    "name_fa": "شهرستان بهارستان",
+    "area_sqkm": 54.47708648,
+    "total_pixels": 5420,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 4344,
+        "valid_coverage_pct": 80.15,
+        "median": -24.56,
+        "mean": -41.5,
+        "p01": -148.12,
+        "p05": -127.26,
+        "p10": -109.49,
+        "p90": -3.06,
+        "min": -259.29,
+        "max": 4.79
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 4835,
+        "valid_coverage_pct": 89.21,
+        "median": -27.33,
+        "mean": -41.97,
+        "p01": -156.84,
+        "p05": -113.89,
+        "p10": -99.58,
+        "p90": -2.82,
+        "min": -279.78,
+        "max": 6.46
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 4319,
+        "valid_coverage_pct": 79.69,
+        "median": -33.89,
+        "mean": -52.67,
+        "p01": -186.01,
+        "p05": -153.44,
+        "p10": -135.28,
+        "p90": -3.89,
+        "min": -348.96,
+        "max": 4.27
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 4319,
+        "valid_coverage_pct": 79.69,
+        "median": 0.04,
+        "mean": -0.63,
+        "p01": -25.62,
+        "p05": -16.02,
+        "p10": -11.52,
+        "p90": 8.96,
+        "min": -54.33,
+        "max": 33.76
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028002",
+    "name_en": "Damavand",
+    "name_fa": "شهرستان دماوند",
+    "area_sqkm": 1847.64505233,
+    "total_pixels": 183816,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 25733,
+        "valid_coverage_pct": 14.0,
+        "median": -8.27,
+        "mean": -9.34,
+        "p01": -63.88,
+        "p05": -25.6,
+        "p10": -18.9,
+        "p90": 2.07,
+        "min": -137.79,
+        "max": 105.79
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028003",
+    "name_en": "Firuzkuh",
+    "name_fa": "شهرستان فیروزکوه",
+    "area_sqkm": 2386.3660883,
+    "total_pixels": 237647,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 12703,
+        "valid_coverage_pct": 5.35,
+        "median": -16.8,
+        "mean": -18.33,
+        "p01": -56.36,
+        "p05": -47.61,
+        "p10": -43.16,
+        "p90": 2.06,
+        "min": -194.58,
+        "max": 93.6
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028005",
+    "name_en": "Islamshahr",
+    "name_fa": "شهرستان اسلامشهر",
+    "area_sqkm": 197.45351427,
+    "total_pixels": 19636,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 14208,
+        "valid_coverage_pct": 72.36,
+        "median": -85.61,
+        "mean": -95.06,
+        "p01": -218.3,
+        "p05": -185.69,
+        "p10": -167.14,
+        "p90": -38.76,
+        "min": -283.62,
+        "max": 3.97
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 16357,
+        "valid_coverage_pct": 83.3,
+        "median": -73.13,
+        "mean": -81.89,
+        "p01": -217.18,
+        "p05": -165.78,
+        "p10": -149.36,
+        "p90": -25.0,
+        "min": -285.73,
+        "max": 18.04
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 13893,
+        "valid_coverage_pct": 70.75,
+        "median": -101.59,
+        "mean": -114.41,
+        "p01": -274.9,
+        "p05": -225.54,
+        "p10": -202.7,
+        "p90": -40.91,
+        "min": -364.03,
+        "max": 13.12
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 13893,
+        "valid_coverage_pct": 70.75,
+        "median": -10.73,
+        "mean": -10.44,
+        "p01": -43.45,
+        "p05": -30.8,
+        "p10": -26.53,
+        "p90": 5.21,
+        "min": -62.19,
+        "max": 115.4
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028006",
+    "name_en": "Malard",
+    "name_fa": "شهرستان ملارد",
+    "area_sqkm": 815.22320352,
+    "total_pixels": 81095,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 24231,
+        "valid_coverage_pct": 29.88,
+        "median": 1.61,
+        "mean": -9.19,
+        "p01": -136.61,
+        "p05": -82.52,
+        "p10": -42.72,
+        "p90": 9.97,
+        "min": -179.89,
+        "max": 40.82
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 58827,
+        "valid_coverage_pct": 72.54,
+        "median": 9.1,
+        "mean": 3.95,
+        "p01": -114.02,
+        "p05": -35.22,
+        "p10": -8.74,
+        "p90": 18.75,
+        "min": -189.78,
+        "max": 70.28
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 18863,
+        "valid_coverage_pct": 23.26,
+        "median": 8.04,
+        "mean": -9.0,
+        "p01": -178.72,
+        "p05": -123.23,
+        "p10": -69.96,
+        "p90": 15.17,
+        "min": -241.66,
+        "max": 55.28
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 18863,
+        "valid_coverage_pct": 23.26,
+        "median": -5.15,
+        "mean": -4.65,
+        "p01": -18.7,
+        "p05": -14.84,
+        "p10": -12.92,
+        "p90": 4.53,
+        "min": -49.58,
+        "max": 39.31
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028007",
+    "name_en": "Pakdasht",
+    "name_fa": "شهرستان پاکدشت",
+    "area_sqkm": 596.35109716,
+    "total_pixels": 59204,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 10147,
+        "valid_coverage_pct": 17.14,
+        "median": 5.59,
+        "mean": 0.28,
+        "p01": -56.79,
+        "p05": -30.29,
+        "p10": -19.07,
+        "p90": 14.83,
+        "min": -92.25,
+        "max": 33.1
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028008",
+    "name_en": "Pardis",
+    "name_fa": "شهرستان پردیس",
+    "area_sqkm": 306.07771945,
+    "total_pixels": 30473,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 2709,
+        "valid_coverage_pct": 8.89,
+        "median": -7.95,
+        "mean": -12.14,
+        "p01": -60.95,
+        "p05": -40.9,
+        "p10": -33.81,
+        "p90": 4.62,
+        "min": -75.83,
+        "max": 69.66
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028009",
+    "name_en": "Pishva",
+    "name_fa": "شهرستان پیشوا",
+    "area_sqkm": 168.03862276,
+    "total_pixels": 16661,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 355,
+        "valid_coverage_pct": 2.13,
+        "median": -66.32,
+        "mean": -62.24,
+        "p01": -98.52,
+        "p05": -90.49,
+        "p10": -88.96,
+        "p90": -23.05,
+        "min": -106.6,
+        "max": -3.29
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028004",
+    "name_en": "Qarchak",
+    "name_fa": "شهرستان قرچک",
+    "area_sqkm": 88.78393583,
+    "total_pixels": 8812,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 6066,
+        "valid_coverage_pct": 68.84,
+        "median": -4.59,
+        "mean": -13.26,
+        "p01": -87.19,
+        "p05": -64.36,
+        "p10": -46.55,
+        "p90": 4.31,
+        "min": -108.25,
+        "max": 14.56
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028011",
+    "name_en": "Rey",
+    "name_fa": "شهرستان ری",
+    "area_sqkm": 2269.48023999,
+    "total_pixels": 225021,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 138967,
+        "valid_coverage_pct": 61.76,
+        "median": 0.85,
+        "mean": 0.84,
+        "p01": -23.37,
+        "p05": -9.31,
+        "p10": -6.22,
+        "p90": 8.29,
+        "min": -87.75,
+        "max": 67.7
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 48844,
+        "valid_coverage_pct": 21.71,
+        "median": -4.85,
+        "mean": -6.06,
+        "p01": -37.48,
+        "p05": -28.33,
+        "p10": -23.53,
+        "p90": 9.49,
+        "min": -107.01,
+        "max": 68.09
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 45700,
+        "valid_coverage_pct": 20.31,
+        "median": -2.85,
+        "mean": -4.48,
+        "p01": -44.85,
+        "p05": -21.46,
+        "p10": -17.64,
+        "p90": 7.23,
+        "min": -93.0,
+        "max": 39.76
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 45700,
+        "valid_coverage_pct": 20.31,
+        "median": 3.22,
+        "mean": 3.29,
+        "p01": -27.7,
+        "p05": -12.07,
+        "p10": -8.59,
+        "p90": 16.6,
+        "min": -59.48,
+        "max": 49.56
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028012",
+    "name_en": "Robat-Karim",
+    "name_fa": "شهرستان رباط کریم",
+    "area_sqkm": 266.03478597,
+    "total_pixels": 26425,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 21133,
+        "valid_coverage_pct": 79.97,
+        "median": -0.85,
+        "mean": -1.21,
+        "p01": -14.84,
+        "p05": -8.92,
+        "p10": -6.62,
+        "p90": 3.55,
+        "min": -63.87,
+        "max": 33.41
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 24310,
+        "valid_coverage_pct": 92.0,
+        "median": -3.49,
+        "mean": -4.18,
+        "p01": -29.78,
+        "p05": -19.78,
+        "p10": -13.51,
+        "p90": 4.83,
+        "min": -66.86,
+        "max": 34.06
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 20752,
+        "valid_coverage_pct": 78.53,
+        "median": -2.27,
+        "mean": -3.0,
+        "p01": -24.36,
+        "p05": -14.51,
+        "p10": -10.06,
+        "p90": 3.64,
+        "min": -78.88,
+        "max": 21.02
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 20752,
+        "valid_coverage_pct": 78.53,
+        "median": 1.34,
+        "mean": 1.71,
+        "p01": -11.7,
+        "p05": -7.58,
+        "p10": -5.52,
+        "p90": 9.48,
+        "min": -36.26,
+        "max": 42.88
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028010",
+    "name_en": "Shahr-e Qods",
+    "name_fa": "شهرستان قدس",
+    "area_sqkm": 69.52214439,
+    "total_pixels": 6928,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 4567,
+        "valid_coverage_pct": 65.92,
+        "median": -0.54,
+        "mean": -11.34,
+        "p01": -110.18,
+        "p05": -65.04,
+        "p10": -45.65,
+        "p90": 6.09,
+        "min": -129.15,
+        "max": 41.04
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 3979,
+        "valid_coverage_pct": 57.43,
+        "median": 5.34,
+        "mean": -7.57,
+        "p01": -105.9,
+        "p05": -75.52,
+        "p10": -50.87,
+        "p90": 14.11,
+        "min": -121.94,
+        "max": 41.36
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 3100,
+        "valid_coverage_pct": 44.75,
+        "median": 0.91,
+        "mean": -14.99,
+        "p01": -142.45,
+        "p05": -85.82,
+        "p10": -63.44,
+        "p90": 10.54,
+        "min": -161.96,
+        "max": 31.83
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 3100,
+        "valid_coverage_pct": 44.75,
+        "median": -9.88,
+        "mean": -10.27,
+        "p01": -23.09,
+        "p05": -19.91,
+        "p10": -18.01,
+        "p90": -3.38,
+        "min": -39.51,
+        "max": 26.78
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028013",
+    "name_en": "Shahriar",
+    "name_fa": "شهرستان شهریار",
+    "area_sqkm": 373.37769954,
+    "total_pixels": 37132,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 26516,
+        "valid_coverage_pct": 71.41,
+        "median": -31.17,
+        "mean": -61.46,
+        "p01": -196.5,
+        "p05": -172.92,
+        "p10": -158.88,
+        "p90": 0.68,
+        "min": -246.17,
+        "max": 48.19
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 33948,
+        "valid_coverage_pct": 91.43,
+        "median": -25.91,
+        "mean": -49.02,
+        "p01": -188.66,
+        "p05": -157.04,
+        "p10": -143.71,
+        "p90": 14.77,
+        "min": -287.68,
+        "max": 44.04
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 25739,
+        "valid_coverage_pct": 69.32,
+        "median": -37.56,
+        "mean": -72.34,
+        "p01": -246.14,
+        "p05": -214.59,
+        "p10": -197.46,
+        "p90": 9.88,
+        "min": -335.04,
+        "max": 42.48
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 25739,
+        "valid_coverage_pct": 69.32,
+        "median": -10.65,
+        "mean": -10.88,
+        "p01": -29.12,
+        "p05": -23.67,
+        "p10": -20.46,
+        "p90": -1.72,
+        "min": -54.49,
+        "max": 33.96
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028014",
+    "name_en": "Shemiranat",
+    "name_fa": "شهرستان شمیرانات",
+    "area_sqkm": 1168.43596226,
+    "total_pixels": 116684,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 17,
+        "valid_coverage_pct": 0.01,
+        "median": -5.6,
+        "mean": -9.43,
+        "p01": -51.37,
+        "p05": -42.44,
+        "p10": -35.6,
+        "p90": 13.9,
+        "min": -53.61,
+        "max": 24.96
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028015",
+    "name_en": "Tehran",
+    "name_fa": "شهرستان تهران",
+    "area_sqkm": 1380.42418982,
+    "total_pixels": 137525,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 37743,
+        "valid_coverage_pct": 27.44,
+        "median": -1.56,
+        "mean": -18.59,
+        "p01": -214.13,
+        "p05": -125.02,
+        "p10": -79.46,
+        "p90": 11.02,
+        "min": -264.15,
+        "max": 122.85
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 27549,
+        "valid_coverage_pct": 20.03,
+        "median": 3.25,
+        "mean": -16.03,
+        "p01": -198.1,
+        "p05": -122.76,
+        "p10": -80.4,
+        "p90": 19.17,
+        "min": -245.75,
+        "max": 53.17
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 23113,
+        "valid_coverage_pct": 16.81,
+        "median": 0.72,
+        "mean": -31.73,
+        "p01": -276.95,
+        "p05": -179.77,
+        "p10": -125.51,
+        "p90": 13.06,
+        "min": -316.37,
+        "max": 36.1
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 23113,
+        "valid_coverage_pct": 16.81,
+        "median": -12.42,
+        "mean": -12.66,
+        "p01": -35.96,
+        "p05": -28.26,
+        "p10": -23.9,
+        "p90": -1.65,
+        "min": -70.46,
+        "max": 43.27
+      }
+    }
+  },
+  {
+    "adm2_pcode": "IR028016",
+    "name_en": "Varamin",
+    "name_fa": "شهرستان ورامین",
+    "area_sqkm": 1625.70271432,
+    "total_pixels": 160780,
+    "metrics": {
+      "desc_los_mm_yr": {
+        "valid_pixels": 15165,
+        "valid_coverage_pct": 9.43,
+        "median": -8.15,
+        "mean": -21.71,
+        "p01": -128.48,
+        "p05": -91.29,
+        "p10": -68.81,
+        "p90": 2.56,
+        "min": -176.45,
+        "max": 18.94
+      },
+      "asc_los_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "vertical_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      },
+      "east_west_mm_yr": {
+        "valid_pixels": 0,
+        "valid_coverage_pct": 0.0
+      }
+    }
+  }
+]

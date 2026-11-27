@@ -1,0 +1,126 @@
+{
+  "run_id": "prov_province_2026_20261127T080019Z",
+  "phase": "phase3_province",
+  "pipeline_version": "0.1.0-pilot-province",
+  "software_versions": {
+    "engine": "native_tops_province_sbas"
+  },
+  "parameters": {
+    "run_key": "province_2026",
+    "grid_shape": [
+      1296,
+      2826
+    ],
+    "pixel_deg": 0.001,
+    "looks": [
+      5,
+      20
+    ],
+    "wavelength_m": 0.055465763,
+    "start_iso": "2026-04-01T00:00:00Z",
+    "end_iso": "2026-11-26T00:00:00Z",
+    "mosaic_summary": {
+      "DESCENDING": {
+        "tie_equations": 4,
+        "offsets_mm_yr": [
+          -2.5607,
+          -26.6118,
+          -32.135,
+          -2.5608,
+          -0.5374
+        ],
+        "valid_province_pct": 2.91
+      }
+    },
+    "elapsed_sec": 5988.6
+  },
+  "inputs": [
+    {
+      "source_name": "OCHA HDX COD-AB Iran",
+      "url": "https://data.humdata.org/dataset/247b4026-79ff-4b16-95b9-0f366792d2cc/resource/6f85c07b-d29d-4b96-964c-0052b949f3b3/download/irn_admin_boundaries.geojson.zip",
+      "identifier": "cod-ab-irn:IR028",
+      "version": "v01",
+      "acquisition_date": "2019-05-14",
+      "fetched_at": "2026-11-25T15:50:35.533399Z",
+      "license": "CC BY-IGO (http://creativecommons.org/licenses/by/3.0/igo/legalcode)",
+      "unit": "degrees (EPSG:4326)",
+      "crs": "EPSG:4326",
+      "sha256": "607382b2bf5f4da942b28555219ae7ea3492d15104bdcaa4e6836eda25ec64bd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\boundaries\\boundaries\\tehran_province_ir028.geojson",
+      "cache_hit": true,
+      "notes": "Extracted 1 province and 16 counties for IR028"
+    }
+  ],
+  "outputs": [
+    {
+      "product_id": "prov_province_2026_20261127T080019Z_desc_velocity_mm_yr",
+      "product_type": "desc_los_velocity",
+      "path": "data\\processed\\province\\province_2026\\desc_los_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (LOS; negative=away/subsidence)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.029093469912263654,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T09:40:07.330478Z",
+      "sha256": "42f7f24633f08fa3a0d42a8a86bc09a3f782b4c4d2964dd7382f8e5e7c4af785",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T080019Z_desc_velocity_std_mm_yr",
+      "product_type": "desc_los_std",
+      "path": "data\\processed\\province\\province_2026\\desc_los_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.029093469912263654,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T09:40:07.741481Z",
+      "sha256": "fa12a0de5292ebba25751d3958d599b3acddbc6b279370817694dda02dff5d70",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_province_2026_20261127T080019Z_desc_temporal_coherence",
+      "product_type": "desc_temporal_coherence",
+      "path": "data\\processed\\province\\province_2026\\desc_temporal_coherence.cog.tif",
+      "unit": "dimensionless (0-1)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.029093469912263654,
+      "date_start": "2026-04-01T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-27T09:40:08.133464Z",
+      "sha256": "0342202e1218714ea47771ad2b02277d4210ab0c54dec74c49a93e1df8a3cb6d",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    }
+  ],
+  "status": "completed",
+  "errors": [],
+  "started_at": "2026-11-27T08:00:39.913160Z",
+  "completed_at": "2026-11-27T09:40:08.297512Z"
+}

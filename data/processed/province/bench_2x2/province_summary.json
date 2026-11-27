@@ -1,0 +1,34 @@
+{
+  "run_key": "bench_2x2",
+  "grid_shape": [
+    1296,
+    2826
+  ],
+  "pixel_deg": 0.001,
+  "looks": [
+    5,
+    20
+  ],
+  "wavelength_m": 0.055465763,
+  "start_iso": "2026-05-15T00:00:00Z",
+  "end_iso": "2026-11-26T00:00:00Z",
+  "mosaic_summary": {
+    "DESCENDING": {
+      "tie_equations": 1,
+      "offsets_mm_yr": [
+        3.106,
+        2.5114
+      ],
+      "valid_province_pct": 18.68
+    },
+    "ASCENDING": {
+      "tie_equations": 1,
+      "offsets_mm_yr": [
+        19.261,
+        -5.8683
+      ],
+      "valid_province_pct": 16.21
+    }
+  },
+  "elapsed_sec": 1522.7
+}

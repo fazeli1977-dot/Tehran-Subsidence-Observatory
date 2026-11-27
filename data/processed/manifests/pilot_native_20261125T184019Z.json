@@ -1,0 +1,198 @@
+{
+  "run_id": "pilot_native_20261125T184019Z",
+  "phase": "phase1_pilot",
+  "pipeline_version": "0.1.0-pilot-native",
+  "software_versions": {
+    "engine": "native_tops_python",
+    "snaphu": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\tools\\snaphu\\bin\\snaphu.exe"
+  },
+  "parameters": {
+    "burst_id": 73894,
+    "swath": "IW2",
+    "relative_orbit": 35,
+    "orbit_direction": "DESCENDING",
+    "wavelength_m": 0.055465763,
+    "qc_summary": {
+      "total_pixels": 256,
+      "valid_pixels": 0,
+      "valid_fraction": 0.0,
+      "mean_coherence": null,
+      "median_coherence": null,
+      "p10_coherence": null,
+      "p90_coherence": null,
+      "radar_grid_shape": [
+        755,
+        2544
+      ]
+    }
+  },
+  "inputs": [
+    {
+      "source_name": "OCHA HDX COD-AB Iran",
+      "url": "https://data.humdata.org/dataset/247b4026-79ff-4b16-95b9-0f366792d2cc/resource/6f85c07b-d29d-4b96-964c-0052b949f3b3/download/irn_admin_boundaries.geojson.zip",
+      "identifier": "cod-ab-irn:IR028",
+      "version": "v01",
+      "acquisition_date": "2019-05-14",
+      "fetched_at": "2026-11-25T15:50:35.533399Z",
+      "license": "CC BY-IGO (http://creativecommons.org/licenses/by/3.0/igo/legalcode)",
+      "unit": "degrees (EPSG:4326)",
+      "crs": "EPSG:4326",
+      "sha256": "607382b2bf5f4da942b28555219ae7ea3492d15104bdcaa4e6836eda25ec64bd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\boundaries\\boundaries\\tehran_province_ir028.geojson",
+      "cache_hit": true,
+      "notes": "Extracted 1 province and 16 counties for IR028"
+    },
+    {
+      "source_name": "CDSE Sentinel-1 SLC Burst",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Bursts(0da7b0ec-2370-46c0-8158-ced9bbb5f5b8)/$value",
+      "identifier": "0da7b0ec-2370-46c0-8158-ced9bbb5f5b8",
+      "version": "S1D_IW_SLC__1SDV_20261012T023628_20261012T023655_004976_009642_B79D.SAFE",
+      "acquisition_date": "2026-10-12T02:36:53.557458Z",
+      "fetched_at": "2026-11-25T18:40:20.240071Z",
+      "license": "Legal notice on the use of Copernicus Sentinel Data and Service Information",
+      "unit": "complex SLC",
+      "crs": "Radar geometry (WGS84 orbit annotated)",
+      "sha256": "459efef0a0e6ec816cce91c6d1ac2e2eb7cbda74898a0c36d6688b65b6ed98c9",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\raw\\sentinel1\\pilot\\S1A-SLC-20261012T023653-073894-IW2-VV-038466.zip",
+      "cache_hit": true,
+      "notes": "BurstId=73894, Swath=IW2, RelOrbit=35"
+    },
+    {
+      "source_name": "CDSE Sentinel-1 SLC Burst",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Bursts(9521c154-7741-490e-b9d2-ffc604aed76b)/$value",
+      "identifier": "9521c154-7741-490e-b9d2-ffc604aed76b",
+      "version": "S1D_IW_SLC__1SDV_20261024T023628_20261024T023655_005151_009C3D_5E05.SAFE",
+      "acquisition_date": "2026-10-24T02:36:53.663522Z",
+      "fetched_at": "2026-11-25T18:40:20.355303Z",
+      "license": "Legal notice on the use of Copernicus Sentinel Data and Service Information",
+      "unit": "complex SLC",
+      "crs": "Radar geometry (WGS84 orbit annotated)",
+      "sha256": "e9a9610a35a62e04b31ba967f2925748583cb4096fd68160ddae210125565cff",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\raw\\sentinel1\\pilot\\S1A-SLC-20261024T023653-073894-IW2-VV-039997.zip",
+      "cache_hit": true,
+      "notes": "BurstId=73894, Swath=IW2, RelOrbit=35"
+    },
+    {
+      "source_name": "CDSE AUX_POEORB",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1",
+      "identifier": "S1D_OPER_AUX_POEORB_OPOD_20261101T071454_V20261011T225942_20261013T005942.EOF",
+      "version": null,
+      "acquisition_date": "2026-10-12T02:36:53.557458Z",
+      "fetched_at": "2026-11-25T18:40:23.286727Z",
+      "license": "Legal notice on the use of Copernicus Sentinel Data and Service Information",
+      "unit": null,
+      "crs": null,
+      "sha256": "c2f376c0b3eec434410b0832d436d2c32342245e41e4e19f7d72e79871153b9f",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\raw\\orbits\\S1D_OPER_AUX_POEORB_OPOD_20261101T071454_V20261011T225942_20261013T005942.EOF",
+      "cache_hit": false,
+      "notes": null
+    },
+    {
+      "source_name": "CDSE AUX_POEORB",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1",
+      "identifier": "S1D_OPER_AUX_POEORB_OPOD_20261113T071429_V20261023T225942_20261025T005942.EOF",
+      "version": null,
+      "acquisition_date": "2026-10-24T02:36:53.663522Z",
+      "fetched_at": "2026-11-25T18:40:23.293847Z",
+      "license": "Legal notice on the use of Copernicus Sentinel Data and Service Information",
+      "unit": null,
+      "crs": null,
+      "sha256": "3024b188dac1905c7dd0bf0df37ada638e97dfe7d7f2ff1ef84e05b075559a0e",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\raw\\orbits\\S1D_OPER_AUX_POEORB_OPOD_20261113T071429_V20261023T225942_20261025T005942.EOF",
+      "cache_hit": false,
+      "notes": null
+    },
+    {
+      "source_name": "Copernicus DEM GLO-30 COG",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E050_00_DEM/Copernicus_DSM_COG_10_N35_00_E050_00_DEM.tif",
+      "identifier": "Copernicus_DSM_COG_10_N35_00_E050_00_DEM",
+      "version": "GLO-30",
+      "acquisition_date": null,
+      "fetched_at": "2026-11-25T18:40:23.538382Z",
+      "license": "COP-DEM-GLO-30 Full, Free & Open",
+      "unit": "meters (EGM2008 orthometric height)",
+      "crs": "EPSG:4326",
+      "sha256": "c29d43f1af37b9341ee61c53ff5a0bf8d47fc74e17c97e47eec5511e1102ba25",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\dem\\dem\\Copernicus_DSM_COG_10_N35_00_E050_00_DEM.tif",
+      "cache_hit": true,
+      "notes": null
+    },
+    {
+      "source_name": "Copernicus DEM GLO-30 COG",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E051_00_DEM/Copernicus_DSM_COG_10_N35_00_E051_00_DEM.tif",
+      "identifier": "Copernicus_DSM_COG_10_N35_00_E051_00_DEM",
+      "version": "GLO-30",
+      "acquisition_date": null,
+      "fetched_at": "2026-11-25T18:40:23.578939Z",
+      "license": "COP-DEM-GLO-30 Full, Free & Open",
+      "unit": "meters (EGM2008 orthometric height)",
+      "crs": "EPSG:4326",
+      "sha256": "7184e4da86a163201ea034ec2c4cb5ba85293d9df0bf2f40b9ee5fcb8303b3dd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\dem\\dem\\Copernicus_DSM_COG_10_N35_00_E051_00_DEM.tif",
+      "cache_hit": true,
+      "notes": null
+    }
+  ],
+  "outputs": [
+    {
+      "product_id": "pilot_native_20261125T184019Z_los_mm",
+      "product_type": "los_displacement_interferogram",
+      "path": "data\\processed\\pilot\\pilot_native_20261125T184019Z\\pilot_los_disp_mm.cog.tif",
+      "unit": "mm (LOS; relative unwrapped phase, single-pair unreferenced)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        60.41310132355133,
+        35.27000366666667,
+        51.77099311111111,
+        33.845170160865806
+      ],
+      "valid_pixel_fraction": 0.0,
+      "date_start": "2026-10-12T02:36:53.557458Z",
+      "date_end": "2026-10-24T02:36:53.663522Z",
+      "created_at": "2026-11-25T18:41:03.341105Z",
+      "sha256": "2a0cce86147e30c11b67f1cd33458992d4f8968ecc573df46256f261fbe34305",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028",
+        "0da7b0ec-2370-46c0-8158-ced9bbb5f5b8",
+        "9521c154-7741-490e-b9d2-ffc604aed76b",
+        "S1D_OPER_AUX_POEORB_OPOD_20261101T071454_V20261011T225942_20261013T005942.EOF",
+        "S1D_OPER_AUX_POEORB_OPOD_20261113T071429_V20261023T225942_20261025T005942.EOF",
+        "Copernicus_DSM_COG_10_N35_00_E050_00_DEM",
+        "Copernicus_DSM_COG_10_N35_00_E051_00_DEM"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "pilot_native_20261125T184019Z_coherence",
+      "product_type": "interferometric_coherence",
+      "path": "data\\processed\\pilot\\pilot_native_20261125T184019Z\\pilot_coherence.cog.tif",
+      "unit": "dimensionless (0-1)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        60.41310132355133,
+        35.27000366666667,
+        51.77099311111111,
+        33.845170160865806
+      ],
+      "valid_pixel_fraction": 0.0,
+      "date_start": "2026-10-12T02:36:53.557458Z",
+      "date_end": "2026-10-24T02:36:53.663522Z",
+      "created_at": "2026-11-25T18:41:03.342045Z",
+      "sha256": "2a0cce86147e30c11b67f1cd33458992d4f8968ecc573df46256f261fbe34305",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028",
+        "0da7b0ec-2370-46c0-8158-ced9bbb5f5b8",
+        "9521c154-7741-490e-b9d2-ffc604aed76b",
+        "S1D_OPER_AUX_POEORB_OPOD_20261101T071454_V20261011T225942_20261013T005942.EOF",
+        "S1D_OPER_AUX_POEORB_OPOD_20261113T071429_V20261023T225942_20261025T005942.EOF",
+        "Copernicus_DSM_COG_10_N35_00_E050_00_DEM",
+        "Copernicus_DSM_COG_10_N35_00_E051_00_DEM"
+      ],
+      "notes": null
+    }
+  ],
+  "status": "completed",
+  "errors": [],
+  "started_at": "2026-11-25T18:40:19.174821Z",
+  "completed_at": "2026-11-25T18:41:03.342045Z"
+}

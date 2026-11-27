@@ -1,0 +1,47 @@
+{
+  "run_id": "prov_province_2026_20261127T094859Z",
+  "phase": "phase3_province",
+  "pipeline_version": "0.1.0-pilot-province",
+  "software_versions": {
+    "engine": "native_tops_province_sbas"
+  },
+  "parameters": {
+    "run_key": "province_2026",
+    "grid_shape": [
+      1296,
+      2826
+    ],
+    "pixel_deg": 0.001,
+    "looks": [
+      5,
+      20
+    ],
+    "wavelength_m": 0.055465763,
+    "start_iso": "2026-04-01T00:00:00Z",
+    "end_iso": "2026-11-26T00:00:00Z"
+  },
+  "inputs": [
+    {
+      "source_name": "OCHA HDX COD-AB Iran",
+      "url": "https://data.humdata.org/dataset/247b4026-79ff-4b16-95b9-0f366792d2cc/resource/6f85c07b-d29d-4b96-964c-0052b949f3b3/download/irn_admin_boundaries.geojson.zip",
+      "identifier": "cod-ab-irn:IR028",
+      "version": "v01",
+      "acquisition_date": "2019-05-14",
+      "fetched_at": "2026-11-25T15:50:35.533399Z",
+      "license": "CC BY-IGO (http://creativecommons.org/licenses/by/3.0/igo/legalcode)",
+      "unit": "degrees (EPSG:4326)",
+      "crs": "EPSG:4326",
+      "sha256": "607382b2bf5f4da942b28555219ae7ea3492d15104bdcaa4e6836eda25ec64bd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\boundaries\\boundaries\\tehran_province_ir028.geojson",
+      "cache_hit": true,
+      "notes": "Extracted 1 province and 16 counties for IR028"
+    }
+  ],
+  "outputs": [],
+  "status": "failed",
+  "errors": [
+    "Client error '429 Too Many Requests' for url 'https://bursts.dataspace.copernicus.eu/v1/product/a8a5d693-54d0-4ae1-8342-9e380fe01232'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  ],
+  "started_at": "2026-11-27T09:49:02.751448Z",
+  "completed_at": "2026-11-27T09:57:40.273094Z"
+}

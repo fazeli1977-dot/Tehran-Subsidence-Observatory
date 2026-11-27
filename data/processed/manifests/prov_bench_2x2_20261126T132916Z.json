@@ -1,0 +1,112 @@
+{
+  "run_id": "prov_bench_2x2_20261126T132916Z",
+  "phase": "phase3_province",
+  "pipeline_version": "0.1.0-pilot-province",
+  "software_versions": {
+    "engine": "native_tops_province_sbas"
+  },
+  "parameters": {
+    "run_key": "bench_2x2",
+    "grid_shape": [
+      1296,
+      2826
+    ],
+    "pixel_deg": 0.001,
+    "looks": [
+      5,
+      20
+    ],
+    "wavelength_m": 0.055465763,
+    "start_iso": "2026-05-15T00:00:00Z",
+    "end_iso": "2026-11-26T00:00:00Z"
+  },
+  "inputs": [
+    {
+      "source_name": "OCHA HDX COD-AB Iran",
+      "url": "https://data.humdata.org/dataset/247b4026-79ff-4b16-95b9-0f366792d2cc/resource/6f85c07b-d29d-4b96-964c-0052b949f3b3/download/irn_admin_boundaries.geojson.zip",
+      "identifier": "cod-ab-irn:IR028",
+      "version": "v01",
+      "acquisition_date": "2019-05-14",
+      "fetched_at": "2026-11-25T15:50:35.533399Z",
+      "license": "CC BY-IGO (http://creativecommons.org/licenses/by/3.0/igo/legalcode)",
+      "unit": "degrees (EPSG:4326)",
+      "crs": "EPSG:4326",
+      "sha256": "607382b2bf5f4da942b28555219ae7ea3492d15104bdcaa4e6836eda25ec64bd",
+      "local_path": "C:\\Users\\alireza fazeli\\Desktop\\Tehran-Subsidence-Observatory\\data\\cache\\boundaries\\boundaries\\tehran_province_ir028.geojson",
+      "cache_hit": true,
+      "notes": "Extracted 1 province and 16 counties for IR028"
+    }
+  ],
+  "outputs": [
+    {
+      "product_id": "prov_bench_2x2_20261126T132916Z_desc_velocity_mm_yr",
+      "product_type": "desc_los_velocity",
+      "path": "data\\processed\\province\\bench_2x2\\desc_los_velocity_mm_yr.cog.tif",
+      "unit": "mm/yr (LOS; negative=away/subsidence)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.18682898100068057,
+      "date_start": "2026-05-15T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-26T14:05:26.485795Z",
+      "sha256": "552d57d3561b1c1b4ee29e12b82d0561df2dc1b3b47b728d7bdd70989b40d1d8",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_bench_2x2_20261126T132916Z_desc_velocity_std_mm_yr",
+      "product_type": "desc_los_std",
+      "path": "data\\processed\\province\\bench_2x2\\desc_los_std_mm_yr.cog.tif",
+      "unit": "mm/yr (1-sigma)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.18682898100068057,
+      "date_start": "2026-05-15T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-26T14:05:26.977368Z",
+      "sha256": "7eac113fb2e8ff07cc56252387ed5e05420c18f18fe9da69cc8fa089479b996d",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    },
+    {
+      "product_id": "prov_bench_2x2_20261126T132916Z_desc_temporal_coherence",
+      "product_type": "desc_temporal_coherence",
+      "path": "data\\processed\\province\\bench_2x2\\desc_temporal_coherence.cog.tif",
+      "unit": "dimensionless (0-1)",
+      "crs": "EPSG:4326",
+      "bounds_wgs84": [
+        50.342,
+        34.855000000000004,
+        53.168,
+        36.151
+      ],
+      "valid_pixel_fraction": 0.18682898100068057,
+      "date_start": "2026-05-15T00:00:00Z",
+      "date_end": "2026-11-26T00:00:00Z",
+      "created_at": "2026-11-26T14:05:27.612878Z",
+      "sha256": "567975a0584674213a100adbd184a247e2830235fc5cefc04d30d551bb47ec7d",
+      "derived_from_ids": [
+        "cod-ab-irn:IR028"
+      ],
+      "notes": null
+    }
+  ],
+  "status": "running",
+  "errors": [],
+  "started_at": "2026-11-26T13:29:20.355729Z",
+  "completed_at": "2026-11-26T14:27:32.073712Z"
+}

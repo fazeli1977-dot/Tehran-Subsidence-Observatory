@@ -1,0 +1,52 @@
+{
+  "run_key": "pilot_s1d_2026",
+  "burst_id": 73894,
+  "swath": "IW2",
+  "relative_orbit": 35,
+  "platform_filter": "S1D",
+  "max_step": 2,
+  "max_temporal_days": 36.0,
+  "looks": [
+    3,
+    12
+  ],
+  "out_pixel_deg": 0.0005,
+  "wavelength_m": 0.055465763,
+  "detrend_background_pixels": 247038,
+  "reference_point": {
+    "row": 312,
+    "col": 1553,
+    "lon": 51.43707379178593,
+    "lat": 35.4980598989614,
+    "mean_coherence": 0.972366452217102,
+    "temporal_std_mm": 1.9517484903335571,
+    "rationale": "Auto-selected pixel (row=312, col=1553) valid across 100% of pairs with mean_coh=0.972 and low inter-pair dispersion (1.95 mm)"
+  },
+  "closure_stats": {
+    "triangle_count": 10,
+    "rms_closure_rad": 0.14389748871326447,
+    "median_abs_closure_rad": 0.04993647336959839,
+    "fraction_within_half_cycle": 0.9998197061797937
+  },
+  "sbas_summary": {
+    "epochs": [
+      "2026-06-26",
+      "2026-07-08",
+      "2026-07-20",
+      "2026-08-01",
+      "2026-08-13",
+      "2026-08-25",
+      "2026-09-06",
+      "2026-09-18",
+      "2026-09-30",
+      "2026-10-12",
+      "2026-10-24",
+      "2026-11-05"
+    ],
+    "pairs_count": 21,
+    "valid_pixels": 608849,
+    "total_pixels": 1422410,
+    "valid_fraction": 0.4280404384108661,
+    "elapsed_sec": 59.4
+  }
+}

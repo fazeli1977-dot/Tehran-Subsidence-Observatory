@@ -1,0 +1,59 @@
+project:
+  name: "Tehran Subsidence Observatory"
+  name_fa: "رصدخانه فرونشست زمین استان تهران"
+  pipeline_version: "0.1.0-pilot"
+  target_start_year: 2015
+
+aoi:
+  province_name: "Tehran"
+  province_pcode: "IR028"
+  boundary_source: "ocha_hdx_cod_ab_irn"
+  boundary_version: "v01"
+  boundary_license: "CC BY-IGO"
+  boundary_package_url: "https://data.humdata.org/dataset/cod-ab-irn"
+
+pilot:
+  orbit_direction: "DESCENDING"
+  relative_orbit: 35
+  swath_identifier: "IW2"
+  burst_id: 73894
+  polarization: "VV"
+  acquisition_count_target: 8
+  max_temporal_baseline_days: 48
+
+sources:
+  cdse:
+    odata_base: "https://catalogue.dataspace.copernicus.eu/odata/v1"
+    token_url: "https://identity.dataspace.copernicus.eu/auth/realms/CDSE/protocol/openid-connect/token"
+    bursts_extract_url: "https://bursts.dataspace.copernicus.eu/v1/product"
+    license: "Legal notice on the use of Copernicus Sentinel Data and Service Information"
+  copernicus_dem:
+    cog_s3_base: "https://copernicus-dem-30m.s3.amazonaws.com"
+    resolution_m: 30
+    license: "COP-DEM-GLO-30 Full, Free & Open"
+
+qc_thresholds:
+  min_pair_coherence_unw: 0.25
+  min_mean_coherence_valid: 0.30
+  layover_shadow_mask_enabled: true
+  max_perpendicular_baseline_m: 250.0
+  reference_min_coherence: 0.60
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  cache_dir: "data/cache"
+  logs_dir: "logs"
+province:
+  out_pixel_deg: 0.001
+  n_rg_looks: 20
+  n_az_looks: 5
+  max_temporal_days: 60.0
+  max_step: 2
+  min_tie_coherence: 0.70
+  min_pair_coherence_unw: 0.25
+  slope_mask_deg: 35.0
+  workers: 4
+  cleanup_heavy_intermediates: true
+  prune_raw_zips_after_burst: true
