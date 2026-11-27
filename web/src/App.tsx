@@ -573,6 +573,18 @@ export function App() {
           </ul>
         </section>
       )}
+      <footer className="site-footer">
+        <div>
+          <strong>{lang === "fa" ? "?????? ????? ????" : "Alireza Fazeli Sani"}</strong>
+           ? 
+          <a href="mailto:alirezafazeli@live.com">alirezafazeli@live.com</a>
+        </div>
+        <div className="footer-links">
+          <a href="https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory" target="_blank" rel="noreferrer">GitHub</a>
+           ? 
+          <a href="https://doi.org/10.5281/zenodo.24596733" target="_blank" rel="noreferrer">Zenodo DOI</a>
+        </div>
+      </footer>
     </div>
   );
 }

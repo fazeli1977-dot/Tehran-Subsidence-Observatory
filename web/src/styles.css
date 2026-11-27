@@ -631,3 +631,17 @@ select {
   color: #38bdf8;
   margin-bottom: 8px;
 }
+
+.site-footer {
+  margin-top: 24px;
+  padding: 14px 18px;
+  border-top: 1px solid #1e293b;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+.site-footer a { color: #38bdf8; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
