@@ -14,13 +14,13 @@
 
 **Tehran Subsidence Observatory** is an end-to-end, reproducible InSAR processing and WebGIS platform monitoring active land subsidence across all **16 counties of Tehran Province** (`13,613.39 km2`, OCHA COD-AB `IR028`) using real **Sentinel-1A / Sentinel-1D IW TOPS SLC** acquisitions (`2026-04-03` to `2026-11-05`, spanning the operational S1A-to-S1D handoff) and `AUX_POEORB` precise orbits.
 
-## Key Scientific Capabilities & Verified Results
+## Key Scientific Capabilities & Processing Outputs
 
 - **Real Multi-Burst TOPS SBAS Engine:** 11 active bursts across 3 tracks (`D35`, `D137`, `A28`) merged onto a unified `0.001 deg (~100 m)` province grid.
 - **2D Vertical & East-West Decomposition:** Combines Descending (`25.46%` province coverage, `16/16` counties) and Ascending (`16.16%` coverage, `8/16` counties) LOS rates with `1-sigma` uncertainty propagation (`min |det| >= 0.15`).
 - **Curvature-Aware Asymmetric IRLS Detrending:** Separates localized alluvial subsidence bowls from regional orbital ramps and stratified tropospheric delay against `Copernicus GLO-30 DEM`.
 - **Zero-Extrapolation Honesty:** Areas outside acquired burst footprints or below temporal coherence (`tcoh < 0.72`) are explicitly masked and reported as uncovered.
-- **Peak Measured Vertical Subsidence (2026):** `-364.0 mm/yr` in the Southwest Tehran Plain (`Islamshahr`: median `-101.6 mm/yr`, `Baharestan`: peak `-349.0 mm/yr`, `Shahriar`: peak `-335.0 mm/yr`, `Tehran County`: peak `-316.4 mm/yr`), anchored against stable Tehran urban bedrock (`~0 mm/yr`).
+- **Peak Estimated Vertical Subsidence Rate (2026 SBAS Product):** `-364.0 mm/yr` (annualized InSAR/SBAS processing estimate over the 2026 observation window) in the Southwest Tehran Plain (`Islamshahr`: median `-101.6 mm/yr`, `Baharestan`: peak `-349.0 mm/yr`, `Shahriar`: peak `-335.0 mm/yr`, `Tehran County`: peak `-316.4 mm/yr`), referenced to assumed-stable Tehran urban bedrock (`~0 mm/yr`).
 - **Infrastructure & Climate Context:** Screening-level intersection with `5,794` OpenStreetMap critical assets and `Open-Meteo` gridded precipitation/ET0 context.
 
 ## Screenshots
@@ -42,11 +42,11 @@
 - `tests/` — `35` automated `pytest` checks covering pure scientific math, raster rendering, API routes, and OSM deduplication.
 
 ## Quickstart
-
-    uv sync
-    cd web && npm install && npm run build && cd ..
-    uvicorn tso.api.app:app --host 127.0.0.1 --port 8000
-
-## Scientific Disclaimer
-
-All infrastructure intersections represent screening-level (`~100 m`) InSAR velocity overlays and do not substitute for site-specific geotechnical or structural engineering assessments. Meteorological summaries provide regional water-balance context only and do not measure piezometric groundwater levels.
+```bash
+uv sync
+cd web && npm install && npm run build && cd ..
+uvicorn tso.api.app:app --host 127.0.0.1 --port 8000
+Scientific Disclaimer & Limitations
+Processing Estimates vs. Ground Truth: Reported deformation velocities are annualized InSAR/SBAS processing estimates on a ~100 m grid derived from a limited 2026 observation window (2026-04-03 to 2026-11-05) and relative to a local urban bedrock reference assumption. They are subject to phase-unwrapping, tropospheric, and decomposition uncertainties (1-sigma) and have not been independently validated against GNSS or geodetic leveling benchmarks.
+Spatial Coverage: Only pixels within acquired burst footprints and meeting temporal coherence thresholds (tcoh >= 0.72) are reported; 2D decomposition is restricted to areas with both Ascending and Descending coverage.
+Screening Scope: All infrastructure intersections represent screening-level (~100 m) velocity overlays and do not substitute for site-specific geotechnical or structural engineering assessments. Meteorological summaries provide regional water-balance context only and do not measure piezometric groundwater levels.
