@@ -42,11 +42,13 @@
 - `tests/` — `35` automated `pytest` checks covering pure scientific math, raster rendering, API routes, and OSM deduplication.
 
 ## Quickstart
-```bash
-uv sync
-cd web && npm install && npm run build && cd ..
-uvicorn tso.api.app:app --host 127.0.0.1 --port 8000
-Scientific Disclaimer & Limitations
-Processing Estimates vs. Ground Truth: Reported deformation velocities are annualized InSAR/SBAS processing estimates on a ~100 m grid derived from a limited 2026 observation window (2026-04-03 to 2026-11-05) and relative to a local urban bedrock reference assumption. They are subject to phase-unwrapping, tropospheric, and decomposition uncertainties (1-sigma) and have not been independently validated against GNSS or geodetic leveling benchmarks.
-Spatial Coverage: Only pixels within acquired burst footprints and meeting temporal coherence thresholds (tcoh >= 0.72) are reported; 2D decomposition is restricted to areas with both Ascending and Descending coverage.
-Screening Scope: All infrastructure intersections represent screening-level (~100 m) velocity overlays and do not substitute for site-specific geotechnical or structural engineering assessments. Meteorological summaries provide regional water-balance context only and do not measure piezometric groundwater levels.
+
+    uv sync
+    cd web && npm install && npm run build && cd ..
+    uvicorn tso.api.app:app --host 127.0.0.1 --port 8000
+
+## Scientific Disclaimer & Limitations
+
+- **Processing Estimates vs. Ground Truth:** Reported deformation velocities are annualized InSAR/SBAS processing estimates on a `~100 m` grid derived from a limited 2026 observation window (`2026-04-03` to `2026-11-05`) and relative to a local urban bedrock reference assumption. They are subject to phase-unwrapping, tropospheric, and decomposition uncertainties (`1-sigma`) and have **not** been independently validated against GNSS or geodetic leveling benchmarks.
+- **Spatial Coverage:** Only pixels within acquired burst footprints and meeting temporal coherence thresholds (`tcoh >= 0.72`) are reported; 2D decomposition is restricted to areas with both Ascending and Descending coverage.
+- **Screening Scope:** All infrastructure intersections represent screening-level (`~100 m`) velocity overlays and do not substitute for site-specific geotechnical or structural engineering assessments. Meteorological summaries provide regional water-balance context only and do not measure piezometric groundwater levels.
