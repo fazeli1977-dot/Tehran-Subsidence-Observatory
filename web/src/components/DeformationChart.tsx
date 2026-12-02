@@ -66,7 +66,13 @@ export const DeformationChart: React.FC<Props> = ({
 
   return (
     <div className="chart-wrap">
-      <svg viewBox={`0 0 ${width} ${height}`} className="svg-chart" style={{ direction: "ltr" }} role="img" aria-label="LOS displacement time series">
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        className="svg-chart"
+        style={{ direction: "ltr" }}
+        role="img"
+        aria-label={lang === "fa" ? "سری زمانی جابه‌جایی در راستای خط دید (LOS)" : "LOS displacement time series"}
+      >
         <rect x={padL} y={padT} width={plotW} height={plotH} rx={4} className="chart-bg" />
 
         {precipBars.map((b) => {
