@@ -10,6 +10,7 @@ on:
     paths:
       - "web/**"
       - ".github/workflows/web.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -31,3 +32,38 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build:pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages-bundle
+          path: web/dist-pages
+          retention-days: 7
+
+  deploy:
+    name: Publish to Cloudflare Pages
+    needs: web-quality
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pages-bundle
+          path: dist-pages
+      - name: Check Cloudflare credentials
+        id: creds
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCOUNT" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID are not set, so the Pages bundle was not published."
+          fi
+      - name: Publish production deployment
+        if: steps.creds.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist-pages --project-name=tehran-subsidence-observatory --branch=main
