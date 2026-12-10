@@ -2,13 +2,13 @@
 
 **Multi-Track Sentinel-1A/1D IW TOPS SBAS Land Subsidence Monitoring & 2D Decomposition Platform for Tehran Province**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)](https://tehran-subsidence-observatory.pages.dev/)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React + MapLibre](https://img.shields.io/badge/WebGIS-React_%2B_MapLibre_GL-61DAFB?logo=react&logoColor=black)](https://maplibre.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> **Live Public Observatory:** [cd1fb290.tehran-subsidence-observatory.pages.dev](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)
+> **Live Public Observatory:** [tehran-subsidence-observatory.pages.dev](https://tehran-subsidence-observatory.pages.dev/)
 
 ## Overview
 

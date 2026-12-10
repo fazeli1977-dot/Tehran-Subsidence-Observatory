@@ -1,5 +1,6 @@
 import React from "react";
 import type { ClimateStation, Lang, PointSeriesItem } from "../types";
+import { deformationChartAriaLabel } from "./deformationChartA11y";
 
 interface Props {
   descSeries: PointSeriesItem[];
@@ -71,7 +72,7 @@ export const DeformationChart: React.FC<Props> = ({
         className="svg-chart"
         style={{ direction: "ltr" }}
         role="img"
-        aria-label={lang === "fa" ? "سری زمانی جابه‌جایی در راستای خط دید (LOS)" : "LOS displacement time series"}
+        aria-label={deformationChartAriaLabel(lang)}
       >
         <rect x={padL} y={padT} width={plotW} height={plotH} rx={4} className="chart-bg" />
 
