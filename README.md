@@ -2,6 +2,10 @@
 
 **Multi-Track Sentinel-1A/1D IW TOPS SBAS Land Subsidence Monitoring & 2D Decomposition Platform for Tehran Province**
 
+This research and screening project is intended for geospatial researchers and environmental practitioners exploring ground deformation in Tehran Province. It provides InSAR processing estimates and a WebGIS viewer, not independently validated ground truth or site-specific engineering conclusions. See [CONTRIBUTING.md](CONTRIBUTING.md) to report issues or collaborate.
+
+[![CI](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/ci.yml/badge.svg)](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/ci.yml)
+[![Web Quality](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/web.yml/badge.svg)](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/web.yml)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)](https://tehran-subsidence-observatory.pages.dev/)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
