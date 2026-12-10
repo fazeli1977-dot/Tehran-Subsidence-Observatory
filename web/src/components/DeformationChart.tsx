@@ -1,5 +1,6 @@
 import React from "react";
 import type { ClimateStation, Lang, PointSeriesItem } from "../types";
+import { deformationChartAriaLabel } from "./deformationChartA11y";
 
 interface Props {
   descSeries: PointSeriesItem[];
@@ -66,7 +67,13 @@ export const DeformationChart: React.FC<Props> = ({
 
   return (
     <div className="chart-wrap">
-      <svg viewBox={`0 0 ${width} ${height}`} className="svg-chart" style={{ direction: "ltr" }} role="img" aria-label="LOS displacement time series">
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        className="svg-chart"
+        style={{ direction: "ltr" }}
+        role="img"
+        aria-label={deformationChartAriaLabel(lang)}
+      >
         <rect x={padL} y={padT} width={plotW} height={plotH} rx={4} className="chart-bg" />
 
         {precipBars.map((b) => {

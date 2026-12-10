@@ -5,13 +5,14 @@
 This research and screening project is intended for geospatial researchers and environmental practitioners exploring ground deformation in Tehran Province. It provides InSAR processing estimates and a WebGIS viewer, not independently validated ground truth or site-specific engineering conclusions. See [CONTRIBUTING.md](CONTRIBUTING.md) to report issues or collaborate.
 
 [![CI](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/ci.yml/badge.svg)](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/ci.yml)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)
+[![Web Quality](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/web.yml/badge.svg)](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory/actions/workflows/web.yml)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-F38020?logo=cloudflarepages&logoColor=white)](https://tehran-subsidence-observatory.pages.dev/)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React + MapLibre](https://img.shields.io/badge/WebGIS-React_%2B_MapLibre_GL-61DAFB?logo=react&logoColor=black)](https://maplibre.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> **Live Public Observatory:** [cd1fb290.tehran-subsidence-observatory.pages.dev](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)
+> **Live Public Observatory:** [tehran-subsidence-observatory.pages.dev](https://tehran-subsidence-observatory.pages.dev/)
 
 ## Overview
 
